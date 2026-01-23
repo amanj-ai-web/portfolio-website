@@ -5,7 +5,7 @@ import {
   faPhone,
 } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import React, { useState } from "react";
+import { useState } from "react";
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -28,7 +28,7 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="pt-28 pb-10 px-4 bg-gray-50">
+    <section id="contact" className="pt-24 sm:pt-28 pb-10 px-4 bg-gray-50">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-4xl font-bold text-center mb-12">Get In Touch</h2>
         <div className="grid md:grid-cols-2 gap-12 items-center">
@@ -89,7 +89,7 @@ const Contact = () => {
             ></textarea>
             <button
               type="submit"
-              className="w-full px-8 py-3 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-lg hover:shadow-lg transition font-semibold"
+              className="w-full px-8 py-3 bg-black text-white rounded-lg hover:shadow-lg transition font-semibold"
             >
               Send Message
             </button>

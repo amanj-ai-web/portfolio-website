@@ -1,6 +1,6 @@
 import React from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faReact } from '@fortawesome/free-brands-svg-icons';
+import { faGithub, faReact } from '@fortawesome/free-brands-svg-icons';
 import { faGears, faToolbox, faSatellite, faPalette, faMobile } from '@fortawesome/free-solid-svg-icons'; 
 
 const SkillBar = ({ skill, percentage }) => {
@@ -32,7 +32,7 @@ const Skills = () => {
   ];
 
   return (
-    <section id="skills" className="pt-28 pb-0 px-4 bg-gray-50">
+    <section id="skills" className="pt-24 sm:pt-28 pb-0 px-4 bg-gray-50">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-4xl font-bold text-center mb-12 text-black">Skills & Expertise</h2>
         <div className="grid md:grid-cols-2 gap-12">
@@ -80,9 +80,9 @@ const Skills = () => {
               </div>
               <div className="bg-gray-100 p-4 rounded-lg text-center">
                 <div className="text-2xl mb-2">
-                  <FontAwesomeIcon icon={faToolbox} className="text-black" />
+                  <FontAwesomeIcon icon={faGithub} className="text-black" />
                 </div>
-                <p className="font-semibold text-gray-800">Tools</p>
+                <p className="font-semibold text-gray-800">Git & Github</p>
               </div>
             </div>
           </div>

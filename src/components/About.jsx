@@ -2,7 +2,7 @@ import React from 'react';
 
 const About = () => {
   return (
-    <section id="about" className="pt-28 pb-0 px-4 bg-white">
+    <section id="about" className="pt-24 sm:pt-28 pb-0 px-4 bg-white">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-4xl font-bold text-center mb-12">About Me</h2>
         <div className="grid md:grid-cols-2 gap-12">
