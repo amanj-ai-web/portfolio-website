@@ -1,9 +1,5 @@
 import { faLinkedin } from "@fortawesome/free-brands-svg-icons";
-import {
-  faEnvelope,
-  faLocation,
-  faPhone,
-} from "@fortawesome/free-solid-svg-icons";
+import { faEnvelope, faLocation, faPhone } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { useState } from "react";
 
@@ -28,34 +24,38 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="pt-24 sm:pt-28 pb-10 px-4 bg-gray-50">
+    <section id="contact" className="pt-24 sm:pt-28 pb-16 px-4 bg-gray-50">
       <div className="max-w-6xl mx-auto">
-        <h2 className="text-4xl font-bold text-center mb-12">Get In Touch</h2>
-        <div className="grid md:grid-cols-2 gap-12 items-center">
+        {/* Section Title */}
+        <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-center mb-12">
+          Get In Touch
+        </h2>
+
+        <div className="grid gap-12 md:grid-cols-2 items-start">
           {/* Contact Info */}
           <div className="space-y-8">
             <div className="flex items-center gap-4">
-              <FontAwesomeIcon icon={faEnvelope} className="text-3xl" />
-              <p className="text-gray-600">amanj.ai.web@gmail.com</p>
+              <FontAwesomeIcon icon={faEnvelope} className="text-3xl text-black-600" />
+              <p className="text-gray-700 break-all">amanj.ai.web@gmail.com</p>
             </div>
             <div className="flex items-center gap-4">
-              <FontAwesomeIcon icon={faLinkedin} className="text-3xl" />
-              <p className="text-gray-600">linkedin.com/in/amanj-ai-web</p>
+              <FontAwesomeIcon icon={faLinkedin} className="text-3xl text-black-700" />
+              <p className="text-gray-700 break-all">linkedin.com/in/amanj-ai-web</p>
             </div>
             <div className="flex items-center gap-4">
-              <FontAwesomeIcon icon={faPhone} className="text-3xl" />
-              <p className="text-gray-600">+91 9770358829</p>
+              <FontAwesomeIcon icon={faPhone} className="text-3xl text-black-600" />
+              <p className="text-gray-700">+91 9770358829</p>
             </div>
             <div className="flex items-center gap-4">
-              <FontAwesomeIcon icon={faLocation} className="text-3xl" />
-              <p className="text-gray-600">sagar, India</p>
+              <FontAwesomeIcon icon={faLocation} className="text-3xl text-black-500" />
+              <p className="text-gray-700">Sagar, India</p>
             </div>
           </div>
 
           {/* Contact Form */}
           <form
             onSubmit={handleSubmit}
-            className="space-y-4 bg-white p-8 rounded-lg shadow-lg"
+            className="space-y-4 bg-white p-6 sm:p-8 rounded-xl shadow-lg hover:shadow-2xl transition"
           >
             <input
               id="name"
@@ -64,7 +64,7 @@ const Contact = () => {
               value={formData.name}
               onChange={handleChange}
               required
-              className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-600"
+              className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-black-600 focus:border-black-600 transition"
               placeholder="Your Name"
             />
             <input
@@ -74,7 +74,7 @@ const Contact = () => {
               value={formData.email}
               onChange={handleChange}
               required
-              className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-600"
+              className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-black-600 focus:border-black-600 transition"
               placeholder="your@email.com"
             />
             <textarea
@@ -84,12 +84,12 @@ const Contact = () => {
               onChange={handleChange}
               required
               rows="5"
-              className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-600"
+              className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-black-600 focus:border-black-600 transition"
               placeholder="Your message here..."
             ></textarea>
             <button
               type="submit"
-              className="w-full px-8 py-3 bg-black text-white rounded-lg hover:shadow-lg transition font-semibold"
+              className="w-full px-6 py-3 bg-black text-white rounded-lg hover:bg-gray-900 hover:shadow-lg transition font-semibold"
             >
               Send Message
             </button>

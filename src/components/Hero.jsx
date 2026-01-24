@@ -6,41 +6,45 @@ import profile from "../assets/profile.jpg";
 
 const Hero = () => {
   return (
-    <section id="home" className="pt-28 sm:pt-48 pb-0 sm:pb-20 px-4 bg-white">
+    <section id="home" className="pt-28 sm:pt-40 md:pt-48 pb-12 px-4 bg-white">
       <div className="max-w-6xl mx-auto">
-        <div className="grid md:grid-cols-2 gap-12 items-center">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           {/* Left Content */}
-          <div className="space-y-6 animate-fade-in-up">
-            <h1 className="text-4xl md:text-6xl font-bold leading-tight text-black">
-              Hi, I'm <span className="text-black">Aman Jain</span>
+          <div className="space-y-6 animate-fade-in-up text-center md:text-left">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold leading-tight text-black">
+              Hi, I'm <span className="text-teal-600">Aman Jain</span>
             </h1>
-            <p className="text-lg text-gray-700">
+            <p className="text-lg sm:text-xl text-gray-700">
               A passionate React developer crafting beautiful and responsive web
               applications. I love turning ideas into reality with clean,
               efficient code.
             </p>
-            <div className="flex gap-4 flex-wrap pt-4 justify-center md:justify-start">
+
+            {/* Action Buttons */}
+            <div className="flex flex-wrap gap-4 justify-center md:justify-start pt-4">
               <a
                 href="#projects"
-                className="px-4 sm:px-8 py-2 sm:py-3 bg-black text-white rounded-lg hover:shadow-lg hover:bg-gray-800 transition"
+                className="px-6 sm:px-8 py-3 bg-black text-white rounded-lg hover:shadow-lg hover:bg-gray-800 transition"
               >
                 View My Work
               </a>
               <a
                 href={ResumePDF}
                 download="Aman_Jain_Resume.pdf"
-                className="px-4 sm:px-8 py-2 sm:py-3 border-2 border-black text-black rounded-lg hover:bg-black hover:text-white transition"
+                className="px-6 sm:px-8 py-3 border-2 border-black text-black rounded-lg hover:bg-black hover:text-white transition"
               >
                 Download CV
               </a>
             </div>
+
             {/* Social Links */}
             <div className="flex gap-6 pt-4 justify-center md:justify-start">
               <a
                 href="https://github.com/amanj-ai-web"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-black hover:text-gray-600 text-2xl transition"
+                className="text-black hover:text-gray-600 text-2xl transition transform hover:scale-110"
+                aria-label="GitHub"
               >
                 <FontAwesomeIcon icon={faGithub} />
               </a>
@@ -48,13 +52,15 @@ const Hero = () => {
                 href="https://www.linkedin.com/in/amanj-ai-web/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-black hover:text-gray-600 text-2xl transition"
+                className="text-black hover:text-gray-600 text-2xl transition transform hover:scale-110"
+                aria-label="LinkedIn"
               >
                 <FontAwesomeIcon icon={faLinkedin} />
               </a>
               <a
                 href="mailto:amanj.ai.web@gmail.com"
-                className="text-black hover:text-gray-600 text-2xl transition"
+                className="text-black hover:text-gray-600 text-2xl transition transform hover:scale-110"
+                aria-label="Email"
               >
                 <FontAwesomeIcon icon={faEnvelope} />
               </a>
@@ -62,13 +68,13 @@ const Hero = () => {
           </div>
 
           {/* Right Image/Avatar */}
-          <div className="flex justify-center">
-            <div className="w-64 h-64 md:w-96 md:h-96 bg-black rounded-2xl flex items-center justify-center text-white text-6xl hover:shadow-3xl transition transform hover:scale-105">
+          <div className="flex justify-center md:justify-end">
+            <div className="w-64 h-64 sm:w-72 sm:h-72 md:w-96 md:h-96 rounded-2xl overflow-hidden shadow-2xl transform hover:scale-105 transition">
               <img
-          src={profile}
-          alt={`profile`}
-          className="object-cover "
-        />
+                src={profile}
+                alt="Aman Jain"
+                className="w-full h-full object-cover"
+              />
             </div>
           </div>
         </div>
