@@ -67,7 +67,7 @@ const Hero = () => {
             </div>
           </div>
 
-          {/* Right Image/Avatar */}
+          {/* Right Image */}
           <div className="flex justify-center md:justify-end">
             <div className="w-64 h-64 sm:w-72 sm:h-72 md:w-96 md:h-96 rounded-2xl overflow-hidden shadow-2xl transform hover:scale-105 transition">
               <img
